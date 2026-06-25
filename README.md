@@ -47,6 +47,8 @@
 - Защита от повторного запуска
 - Запоминание положения окна
 
+[Read the full article on Medium](https://medium.com/p/969aa3c051f7)
+
 ## Обратная связь
 
 Баги и предложения — в [Issues](https://github.com/andryhasayan-source/WhereNow/issues).
