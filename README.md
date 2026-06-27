@@ -51,6 +51,11 @@
 
 ## Обратная связь
 
+- 🌐 [shashevpro.ru](https://www.shashevpro.ru)
+- 🛒 [kwork.ru/user/shashevpro](https://kwork.ru/user/shashevpro)
+- ✉️ programmer@shashevpro.ru
+- 💬 [vk.com/shashevpro](https://vk.com/shashevpro)
+
 Баги и предложения — в [Issues](https://github.com/andryhasayan-source/WhereNow/issues).
 
 ## Лицензия
