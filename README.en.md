@@ -28,11 +28,13 @@ A Windows tool that determines your real internet exit point (IP, country, city)
 
 ## Implementation highlights
 
-- Auto-refresh every 5 seconds, with a network watcher reacting within seconds to configuration changes
+- Runs from the system tray: closing the window doesn't quit the app — a compact desktop widget keeps showing the current location
+- Capsule-shaped widget (country flag + code/name), always on top, resizable via corner drag
+- Auto-check interval configurable from the tray/widget menu: 15 sec / 30 sec / 1 min, saved between launches
 - Multi-service consensus voting for geolocation to filter out false positives
 - Double confirmation before reporting a country change
 - Single-instance protection
-- Remembers the last window position between launches
+- Remembers window and widget position between launches
 
 ## Installation
 
@@ -43,9 +45,10 @@ Requirements: Windows 10 / 11
 
 ## What's new in this version
 
-- Additional geolocation services
-- Protection against multiple instances
-- Remembers window position
+- App now minimizes to the tray instead of quitting; a location widget stays on the desktop
+- Configurable auto-check interval (15 sec / 30 sec / 1 min)
+- Smoother, sharper widget rendering (anti-aliased edges, translucent backing, shadow)
+- Fixed a bug that could leave the process running in memory after the window was closed
 
 ## Feedback
 
